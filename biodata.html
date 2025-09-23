@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshata Hadapad - Biodata</title>
+    <style>
+        /* CSS for the entire page */
+        body {
+            background-color: #0b4e54; /* Dark teal background color from the image */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #fff; /* White text color */
+        }
+
+        .biodata-container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto; /* Center the container on the page */
+            padding: 20px;
+            box-sizing: border-box; /* Include padding in the element's total width and height */
+        }
+
+        .header {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #d2c688; /* Golden color for the name */
+        }
+
+        .section {
+            background-color: #00000020; /* Slightly transparent black background for sections */
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            padding: 8px 15px;
+            background-color: #d2c688; /* Golden background for titles */
+            color: #0b4e54; /* Dark teal text for titles */
+            display: inline-block;
+            border-radius: 5px;
+            position: relative;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-bottom: 20px;
+        }
+
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+            padding-bottom: 5px;
+        }
+
+        .data-row:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .label {
+            font-weight: bold;
+            flex-basis: 35%;
+            color: #d2c688; /* Golden color for labels */
+        }
+
+        .value {
+            flex-basis: 60%;
+            text-align: right;
+            color: #fff;
+        }
+        
+        .value.left-align {
+            text-align: left;
+        }
+
+        /* Responsive design for mobile view */
+        @media (max-width: 600px) {
+            .biodata-container {
+                padding: 10px;
+            }
+            .header {
+                font-size: 2em;
+            }
+            .data-row {
+                flex-direction: column;
+                align-items: flex-start;
+                text-align: left;
+            }
+            .label, .value {
+                flex-basis: auto;
+                width: 100%;
+                text-align: left;
+            }
+        }
+        .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #0a3d62;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #145a8d;
+    }
+    </style>
+</head>
+<body>
+    <div class="biodata-container">
+        <div class="header">
+            Akshata Hadapad
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">PERSONAL DETAILS</h2>
+            <div class="data-row">
+                <span class="label">DOB:</span>
+                <span class="value">24-04-2005</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Age:</span>
+                <span class="value">20 years 5months</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Time:</span>
+                <span class="value">09:00 PM</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Birth Place:</span>
+                <span class="value">Vadavi near Bellatti</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Height:</span>
+                <span class="value">5'2"</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Education:</span>
+                <span class="value">Pursuing B.E in CSE</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Hobbies:</span>
+                <span class="value left-align">Novel reading, Swimming, Trekking, Cycling</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Languages:</span>
+                <span class="value">Kannada, English, Hindi</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Nationality:</span>
+                <span class="value">Indian</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Marital Status:</span>
+                <span class="value">Unmarried</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">FAMILY</h2>
+            <div class="data-row">
+                <span class="label">Parents:</span>
+                <span class="value left-align">Mr. Basavaraj Hadapad, Hotel management<br>Mrs. Rekha Hadapad, Hotel management</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Siblings (Elder):</span>
+                <span class="value left-align">Aishwarya, currently pursuing MBA, Sangeeta<br>currently studying in 1st PUC, Lata studying in 9th<br>std</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Grand Parents:</span>
+                <span class="value left-align">Late Mr. Kappatappa and Shrimati Parvattavva</span>
+            </div>
+            <div class="data-row">
+                <span class="label">Total members:</span>
+                <span class="value left-align">We are in joint family with my uncle's family in total<br>we are 12 members in our home</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">CONTACT</h2>
+            <div class="data-row">
+                <span class="label"></span>
+                <span class="value left-align">98162824628<br>Petaban, Savanur road<br>Lakshmeshwar, dist Gadag, Karnataka<br>akshatahadapad@gmail.com</span>
+            </div>
+            <a href="index.html" class="back-btn">⬅ Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
